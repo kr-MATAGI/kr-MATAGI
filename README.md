@@ -1,267 +1,93 @@
-<div align="center">
-  <h1>Matagi</h1>
-  <p><strong>AI & Data Engineer</strong></p>
-  <p>데이터 파이프라인부터 AI 에이전트와 프로덕션 서비스까지 만듭니다.</p>
-  <p>
-    <a href="https://matagi-profile.vercel.app/">Portfolio</a> ·
-    <a href="https://github.com/kr-MATAGI">GitHub</a>
-  </p>
-  <p>
-    <img src="https://img.shields.io/badge/LLM_Agents-7C3AED?style=flat-square&logo=openai&logoColor=white" alt="LLM Agents" />
-    <img src="https://img.shields.io/badge/Data_Pipelines-0EA5E9?style=flat-square&logo=databricks&logoColor=white" alt="Data Pipelines" />
-    <img src="https://img.shields.io/badge/Backend_Services-009688?style=flat-square&logo=fastapi&logoColor=white" alt="Backend Services" />
-    <img src="https://img.shields.io/badge/Automation-10B981?style=flat-square&logo=airflow&logoColor=white" alt="Automation" />
-  </p>
-</div>
+# 최재훈 (Matagi)
 
-## About
+**AI / Data Engineer · Backend Developer**
 
-Cafe24 플랫폼개발본부 CSD 팀에서 데이터 파이프라인, AI 에이전트, 백엔드 서비스를 개발합니다. 데이터 수집과 정합성 검증부터 분석, 리포팅, AI 서비스화까지 이어지는 흐름을 설계합니다.
+LLM 에이전트, 데이터 파이프라인, 백엔드 서비스를 연결해 실제 운영 문제를 해결합니다.
 
-- **주요 분야:** AI agent systems, data platforms, workflow automation
-- **핵심 기술:** Python, FastAPI, Airflow, Databricks, PostgreSQL, MySQL, Playwright, LangGraph, Gemini/OpenAI API
-- **엔지니어링 관심사:** OAuth/JWT, PostgreSQL RLS, HMAC, prompt-injection defense, cache-first serving, structured output validation
-- **이전 경험:** Python 백엔드, C++ 내비게이션 소프트웨어, 한국어 NLP/NER/G2P 연구
+[Portfolio](https://matagi-profile.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/cjh-matagi/) · [GitHub](https://github.com/kr-MATAGI)
 
-### Selected Impact
+## 한눈에 보기
 
-- 약 2.8만 개 활성 자사몰의 UI 품질 진단
-- 약 3만 개 Cafe24 PRO 몰의 Google Search Console 등록 자동화
-- 5.5만 행 규모의 VoC 분석 및 개인화 FAQ·코칭 에이전트 구조 설계
-- GEO 측정 및 SEO 데이터 정합성 개선
+Cafe24 플랫폼개발본부 CSD팀에서 데이터 수집부터 분석, 자동화, AI 서비스까지 이어지는 시스템을 개발합니다. 이전에는 대규모 작업 처리 백엔드와 차량용 내비게이션 소프트웨어를 개발했고, 대학원에서는 한국어 자연어처리를 연구했습니다.
 
-## Current Focus
+- **AI 응용:** LangGraph 기반 멀티에이전트 분석, LLM 평가·구조화 출력, 검색 및 도구 라우팅
+- **데이터·백엔드:** Databricks와 Airflow 파이프라인, FastAPI 서비스, PostgreSQL, 메시지 큐
+- **운영과 보안:** 자동화, 데이터 정합성, OAuth/JWT, RLS, HMAC, 프롬프트 인젝션 방어
 
-- LLM Agent를 활용한 업무 자동화, 데이터 분석, 운영 지원 워크플로우
-- Databricks, Airflow, Delta Lake 기반 대규모 데이터 파이프라인
-- FastAPI 기반 데이터 서비스 API와 멀티테넌트 보안 구조
-- SEO/GEO, VoC, quality diagnostics, report automation
-- Structured output, self-correction, tool routing, prompt-injection defense
-- SHAP/Causal SHAP, Sales Shapley, text data quality, model evaluation
+## 주요 성과
 
-## Tech Stack
+- **약 2.8만 개 자사몰 품질 진단:** Playwright 검사를 단일 페이지 로드로 통합해 네트워크 비용 약 83%, 소요시간 약 60% 절감.
+- **약 3만 개 Cafe24 PRO 몰:** Google Search Console 등록과 검색 성과 일일 수집을 자동화하고, 데이터 집계 오차를 개선.
+- **월 5천만 → 3억 건 이상:** HotSeller에서 PostgreSQL과 RabbitMQ·Redis 기반 작업 처리 구조를 개선해 월간 처리량 확대.
+- **5.5만 행 고객 상담 데이터:** LLM 추출·임베딩·클러스터링으로 VoC를 분석하고 개인화 FAQ·코칭 에이전트 구조 설계.
 
-### AI & Agents
+## 주요 프로젝트
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![LangChain](https://img.shields.io/badge/LangChain-22C55E?style=flat-square&logo=langchain&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-6D28D9?style=flat-square&logo=ollama&logoColor=white)
+### 멀티에이전트 데이터 분석
 
-### Backend
+자연어 질문을 Databricks Genie, Vector Search, SQL 워커에 라우팅하는 LangGraph 기반 분석 시스템을 구축했습니다. 구조화 출력 검증, 라우팅 루프 방지, self-correction을 적용했습니다.
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+`Python` `LangGraph` `Databricks` `Vector Search`
 
-### Databases & Messaging
+### 자사몰 진단 및 SEO 자동화
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
-![Kafka](https://img.shields.io/badge/Kafka-4F46E5?style=flat-square&logo=apachekafka&logoColor=white)
+UI·구매 퍼널 진단을 자동화하고, 대규모 Google Search Console 등록과 일일 수집 파이프라인을 구축했습니다. 네트워크·리소스·JavaScript 오류를 함께 수집하고, 수집 데이터의 중복과 집계 오차를 개선했습니다.
 
-### Data Platforms & Automation
+`Python` `Playwright` `Airflow` `S3` `Databricks`
 
-![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+### AI Commerce Analytics & VoC
 
-### Infrastructure & Tools
+FastAPI 데이터 서비스와 성과 분석 대시보드를 개발하고, 고객 상담 분석을 바탕으로 FAQ·코칭 에이전트 구조를 설계했습니다. OAuth/JWT, PostgreSQL RLS와 HMAC을 활용한 접근 제어를 다뤘습니다.
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+`FastAPI` `PostgreSQL` `Redis` `LLM` `SHAP`
 
-## Certifications
+> 위 프로젝트는 실무 작업을 요약한 내용입니다. 공개 코드와 연구는 아래 저장소에서 확인할 수 있습니다.
 
-- ADsP(데이터분석준전문가)
-- 정보처리기사
-- 리눅스마스터 2급
+## 공개 저장소
 
-## Selected Projects
+| 프로젝트 | 내용 |
+| --- | --- |
+| [KT G2P Prototype](https://github.com/kr-MATAGI/KT-G2P-Prototype) | 한국어 TTS 전처리를 위한 발음 변환 모델과 WER/PER 평가 |
+| [NER Model](https://github.com/kr-MATAGI/NER-Model) | BERT/ELECTRA, LSTM/CRF 및 형태소 자질을 활용한 한국어 개체명 인식 |
+| [NER Research Projects](https://github.com/kr-MATAGI/NER-kr) | KLUE·국립국어원 데이터를 활용한 한국어 SpanNER 연구 |
+| [KorLex API](https://github.com/kr-MATAGI/KorLex-API) | 한국어 어휘의미망의 신셋과 어휘 관계를 조회하는 API |
+| [De-identification NER Datasets](https://github.com/kr-MATAGI/De-identification-NER-Datasets) | 개인정보 비식별화 개체명 데이터셋 생성 및 후처리 |
+| [Table Parser](https://github.com/kr-MATAGI/Table-Parser) | 표와 정보상자 구조를 추출하는 데이터 전처리 도구 |
 
-### Professional Projects
+## 기술 스택
 
-#### Databricks LangGraph Multi-Agent Analytics System
+- **Languages:** Python, C++, Java
+- **AI:** LangGraph, LangChain, PyTorch, TensorFlow, Hugging Face, OpenAI API, Gemini API
+- **Backend & Data:** FastAPI, PostgreSQL, MySQL, Redis, RabbitMQ, Kafka
+- **Platform & Operations:** Databricks, Airflow, AWS, Docker, Kubernetes, Linux, Playwright, n8n
 
-- **Function**: 자연어 질의를 데이터 분석 요청으로 변환
-- **Routing**: Databricks Genie, Vector Search, Dynamic SQL Worker로 질의 유형별 라우팅
-- **Structure**: Supervisor / Router / Worker / Sub-Supervisor 4-layer LangGraph
-- **Reliability**: structured output, route-loop 방지, self-correction 루프
-- **Use Case**: 비개발자가 자연어로 운영 지표, 퍼널, SEO 데이터를 질의하고 분석 결과를 받을 수 있는 구조
+## 경력
 
-#### E-commerce Weekly Report Automation
+**Cafe24** · Developer, 플랫폼개발본부 CSD팀 · 2025.08–현재
 
-- **Function**: 쇼핑몰 주간 성과 리포트 자동 생성
-- **Data**: 방문자, 매출, 퍼널, SEO, 상품, 검색 지표
-- **Structure**: Databricks SQL → LLM reasoning → Plotly chart → HTML/PDF report
-- **Analysis**: 문제-원인-데이터-액션 구조, Sales Shapley 기반 매출 기여도 분석
-- **Use Case**: 운영자가 매출 변화 원인과 다음 액션을 빠르게 파악할 수 있는 보고서 자동화
+이전 FGS팀. 데이터 파이프라인, 멀티에이전트 분석, 데이터 서비스와 이커머스 운영 자동화.
 
-#### 자사몰 진단 자동화 시스템
+**HotSeller** · Core Backend Developer · 2023.07–2024.10
 
-- **Function**: 현재까지 약 2.8만 개 활성 자사몰 UI 품질 자동 진단
-- **Checks**: 네트워크 타이밍, 느린 콘텐츠, 리소스 실패, 깨진 이미지/링크, JavaScript 오류, 화이트스크린, 오탈자, 구매 퍼널 장애
-- **Structure**: Playwright 단일 `goto()`에서 네트워크, 콘텐츠, JS, 리소스 검사를 통합 수집
-- **Optimization**: 페이지당 로딩 6회 -> 1회로 줄여 네트워크 비용 약 83%, 소요시간 약 60% 절감
-- **Typo Diagnosis**: LLM 기반 오탈자 검사 프롬프트와 후처리 룰을 개선해 오탐 약 80% 감소
-- **Funnel Diagnosis**: Cafe24 표준 `onclick` 휴리스틱으로 구매 흐름을 재현하고 pass/partial/fail/auth_required 등 단계별 판정
-- **Reliability**: BaseCheckScheduler, Processing -> Pending 복구, 병렬 워커, 빈페이지 LLM 스킵으로 운영 안정성 개선
-- **Use Case**: 운영자가 대규모 사이트 품질 이슈를 주기적으로 탐지하고 조치 우선순위를 잡을 수 있는 진단 플랫폼
+Python 기반 SNS 마케팅 솔루션과 대규모 작업 처리 시스템 개발·운영.
 
-#### GSC/SEO Automation, Daily Collection, and Reporting Pipeline
+**NAVIS-AMS** · HMI Software Developer · 2019.01–2020.06
 
-- **Registration**: Cafe24 PRO 몰 Google Search Console 등록 자동화
-- **Scope**: 현재까지 약 3만 개 Cafe24 PRO 몰 전체 등록 처리
-- **Automation**: 소유권 검증, 사이트맵 제출, 색인 요청 자동화
-- **Daily Collection**: Airflow DAG로 GSC API에서 약 3만 개 몰의 검색 성과 데이터를 매일 수집
-- **Data Pipeline**: GSC API → Airflow → S3 → Databricks 적재 및 정합성 검증
-- **Reporting**: 클릭, 노출, 검색어, 페이지, 디바이스 지표를 활용한 SEO 리포트 제작
-- **Quality**: 중복 적재 제거, 클릭/노출 집계 오차를 +50%대에서 한 자릿수 수준으로 안정화
-- **Platform Fit**: 대량 계정/사이트 단위의 API 수집, 검증, 리포팅 자동화 경험
+C++ 기반 벤츠 내비게이션 온라인 기능 및 Android 프로토타입 개발.
 
-#### VoC Analysis and Personalized FAQ/Coaching Agent
+## 학력과 연구
 
-- **Function**: 고객 상담 데이터 기반 VoC 분석 및 개인화 FAQ/코칭 Agent 설계
-- **Data**: 약 5.5만 행 규모의 고객 상담/문의 데이터
-- **Analysis**: LLM extraction, embedding, UMAP, clustering
-- **Service**: FastAPI/SSE 기반 실시간 응답 구조
-- **Security**: PostgreSQL/Redis, RLS/HMAC 기반 멀티테넌트 보안
-- **Use Case**: 상담 이슈와 비즈니스 지표를 바탕으로 맞춤형 FAQ/코칭을 받을 수 있는 구조
+- **부산대학교** · 정보융합공학 석사, AI 전공 · 2021.09–2023.08
+- **동아대학교** · 컴퓨터공학 학사 · 2013.03–2019.02
+- **자격:** ADsP, 정보처리기사, 리눅스마스터 2급
 
-#### AI Commerce Analytics Cockpit
+<details>
+<summary>논문 보기</summary>
 
-- **Function**: 서비스 성과 요인을 해석하는 AI 분석 대시보드
-- **Backend**: FastAPI 기반 API와 Lakebase → PostgreSQL 동기화
-- **Dashboard**: 계정별 데이터 조회, 성과 요인 시각화, 운영 지표 탐색 화면
-- **Analysis**: SHAP/Causal SHAP, clustering, Sales Shapley
-- **Security**: OAuth/JWT/RLS 접근 제어
-- **Operations**: cache-first serving, SonarQube 기반 정적분석 개선
-
-#### GEO Measurement Pipeline
-
-- **Function**: 생성형 AI 검색 환경에서 브랜드 노출도 측정
-- **Metric**: ChatGPT/Gemini 답변 내 추천·인용률을 Hit Score로 평가
-- **Pipeline**: 브랜드 선정 → 질의 생성 → AI 응답 수집 → 노출 평가
-- **Optimization**: 층화 샘플링과 캐싱으로 API 비용 약 70% 절감 전략 수립
-- **Use Case**: 기존 SEO로 측정하기 어려운 AI 검색 노출도를 정량화
-
-### Open-source Projects
-
-#### [KT G2P Prototype](https://github.com/kr-MATAGI/KT-G2P-Prototype)
-
-- **Purpose**: 한국어 TTS 전처리를 위한 G2P 시스템
-- **Model**: KoCharELECTRA 기반 Encoder-Decoder
-- **Methods**: autoregressive/non-autoregressive decoding, 자소 제한 후처리
-- **Evaluation**: WER/PER 기반 발음열 변환 평가
-
-#### [NER Model](https://github.com/kr-MATAGI/NER-Model)
-
-- **Purpose**: 국립국어원 개체명 분석 말뭉치 기반 한국어 NER
-- **Model**: BERT/ELECTRA + LSTM/CRF
-- **Feature**: 형태소 분석 자질 결합
-- **Evaluation**: Entity F1 중심 성능 비교
-
-#### [NER Research Projects](https://github.com/kr-MATAGI/NER-kr)
-
-- **Purpose**: 한국어 SpanNER 기반 개체명 인식
-- **Data**: KLUE, 국립국어원 말뭉치
-- **Processing**: 데이터 전처리, 형태소 분석 자질 구성
-- **Evaluation**: Entity F1, Character F1
-
-#### [De-identification NER Datasets](https://github.com/kr-MATAGI/De-identification-NER-Datasets)
-
-- **Purpose**: 개인정보 비식별화를 위한 한국어 NER 데이터셋 생성
-- **Data Source**: 위키 문서 기반 문장 추출
-- **Processing**: 개체명 태그 재정의, 규칙 기반 후처리
-- **Model Input**: ELECTRA-CRF 학습 입력 생성
-
-#### [KorLex API](https://github.com/kr-MATAGI/KorLex-API)
-
-- **Purpose**: 한국어 어휘의미망 KorLex 1.5 API화
-- **Data**: 신셋, 어휘 관계, 품사별 의미 정보
-- **Use Case**: 한국어 단어 의미와 관계 정보를 프로그램에서 조회
-
-#### [Table Parser](https://github.com/kr-MATAGI/Table-Parser)
-
-- **Purpose**: 나무위키 테이블과 정보상자 데이터 파싱
-- **Processing**: 표 구조 추출, 정보상자 파싱, 데이터 전처리
-- **Use Case**: 한국어 테이블 언어모델 및 TAPAS 데이터셋 구성
-
-## Work Experience
-
-### Cafe24
-
-**플랫폼개발본부 / CSD 팀** · 2025.08 ~ Present
-
-- **Role**: Developer (AI/Data Engineer)
-- **Previous Team**: FGS Team
-- **Build**: Databricks 데이터 파이프라인, LangGraph AI Agent, FastAPI 데이터 서비스 API
-- **Automation**: 리포트 자동화, UI 품질 진단, GSC/SEO 자동화, VoC 분석, GEO 측정
-- **Security**: OAuth/JWT, PostgreSQL RLS, HMAC, prompt-injection defense
-- **Ops**: Playwright, Selenium, n8n, Airflow 기반 자동화와 데이터 정합성 검증
-
-### HotSeller
-
-**Core Backend Developer** · 2023.07 ~ 2024.10
-
-- **Role**: Python backend developer
-- **Build**: SNS 마케팅 솔루션 개발 및 운영
-- **Data**: PostgreSQL 파티셔닝, 인덱싱, 컬럼 분할, 작업 로그 구조 개선
-- **Queue**: RabbitMQ, Redis, Scheduler, Consumer 기반 작업 처리 구조 개선
-- **Scale**: 월 5천만 건 수준의 작업 처리량을 3억 건 이상까지 확장
-
-### NAVIS-AMS
-
-**HMI Software Developer** · 2019.01 ~ 2020.06
-
-- **Role**: C++ navigation software developer
-- **Build**: 벤츠 내비게이션 온라인 기능 개발
-- **Features**: Live Map, Online Routing, Android prototype porting
-- **Engineering**: cURL, WebSocket, JNI/NDK, SHA-256 기반 데이터 검증
-
-## Publications
-
-- [지식 베이스를 활용한 심층학습 기반의 한국어 발음 변환](https://www.dbpia.co.kr/journal/detail?nodeId=T16857208) · Master's Thesis, 2023
-- [음운 지식베이스를 활용한 딥러닝 기반 한국어 발음열 변환](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11488011) · KCC 2023, Best Paper Award
+- [지식 베이스를 활용한 심층학습 기반의 한국어 발음 변환](https://www.dbpia.co.kr/journal/detail?nodeId=T16857208) · 석사학위논문, 2023
+- [음운 지식베이스를 활용한 딥러닝 기반 한국어 발음열 변환](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11488011) · KCC 2023, 우수논문상
 - [심층 학습 분류 문제로 접근한 문맥 기반 한국어 숫자 발음열 변환](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11488045) · KCC 2023
 - [개체명 인식에서 품사 표현의 방법과 입력 위치의 영향 분석](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11498488) · KIICE 2023
 - [개인정보 비식별화를 위한 개체명 유형 재정의와 학습데이터 생성 방법](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11077874) · KIICE 2022
 
-## Education
-
-- **Pusan National University** · M.S. in Information Convergence Engineering, AI Major (2021.09 ~ 2023.08)
-- **Dong-A University** · B.S. in Computer Engineering (2013.03 ~ 2019.02)
-
-## GitHub Highlights
-
-<div align="center">
-  <a href="https://github.com/kr-MATAGI">
-    <img src="https://img.shields.io/github/followers/kr-MATAGI?style=flat-square&logo=github&color=10B981" />
-  </a>
-  <a href="https://github.com/kr-MATAGI?tab=repositories">
-    <img src="https://img.shields.io/badge/Public%20Repos-33-0EA5E9?style=flat-square&logo=github" />
-  </a>
-  <a href="https://github.com/kr-MATAGI/NER-Model">
-    <img src="https://img.shields.io/github/stars/kr-MATAGI/NER-Model?style=flat-square&logo=github&label=NER--Model&color=F59E0B" />
-  </a>
-</div>
-
-<br />
-
-- Main profile: [github.com/kr-MATAGI](https://github.com/kr-MATAGI)
-- Research repositories: [KT-G2P-Prototype](https://github.com/kr-MATAGI/KT-G2P-Prototype), [NER-Model](https://github.com/kr-MATAGI/NER-Model), [NER-kr](https://github.com/kr-MATAGI/NER-kr)
-- Data/NLP utilities: [De-identification-NER-Datasets](https://github.com/kr-MATAGI/De-identification-NER-Datasets), [KorLex-API](https://github.com/kr-MATAGI/KorLex-API), [Table-Parser](https://github.com/kr-MATAGI/Table-Parser)
-
-<div align="center">
-  <br />
-  <strong>Building practical AI workflows from data pipelines to production services.</strong>
-</div>
+</details>
