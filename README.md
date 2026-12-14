@@ -23,6 +23,10 @@ Cafe24 플랫폼개발본부 CSD팀에서 데이터 수집부터 분석, 자동�
 
 ## 주요 프로젝트
 
+### Cafe24 PRO FullAuto Service 및 부가서비스 리팩토링
+
+현재 Cafe24 PRO FullAuto Service와 부가서비스 리팩토링을 진행하고 있습니다.
+
 ### 멀티에이전트 데이터 분석
 
 자연어 질문을 Databricks Genie, Vector Search, SQL 워커에 라우팅하는 LangGraph 기반 분석 시스템을 구축했습니다. 구조화 출력 검증, 라우팅 루프 방지, self-correction을 적용했습니다.
@@ -65,7 +69,7 @@ FastAPI 데이터 서비스와 성과 분석 대시보드를 개발하고, 고�
 
 **Cafe24** · Developer, 플랫폼개발본부 CSD팀 · 2025.08–현재
 
-이전 FGS팀. 데이터 파이프라인, 멀티에이전트 분석, 데이터 서비스와 이커머스 운영 자동화.
+현재 Cafe24 PRO FullAuto Service 및 부가서비스 리팩토링을 진행 중입니다. 이전 FGS팀에서 데이터 파이프라인, 멀티에이전트 분석, 데이터 서비스와 이커머스 운영 자동화를 담당했습니다.
 
 **HotSeller** · Core Backend Developer · 2023.07–2024.10
 
